@@ -1,0 +1,301 @@
+text,category,language,source
+"Schreib eine Java-Schleife, die die Zahlen von 1 bis 10 ausgibt.",coding,de,claude
+wie lese ich in java eine datei zeile für zeile ein,coding,de,claude
+"Schreib mir eine SQL-Abfrage, die alle Kunden aus Wien findet.",coding,de,claude
+"Was ist falsch an meinem Code? if (name == ""Max"") funktioniert nicht",coding,de,claude
+Wie kann ich in Python eine Liste nach dem zweiten Element sortieren?,coding,de,claude
+"ich krieg immer IndexError: list index out of range, was mach ich falsch",coding,de,claude
+"Schreib ein Bash-Skript, das alle .log-Dateien löscht, die älter als 7 Tage sind.",coding,de,claude
+Kannst du diesen Code kommentieren: def f(n): return 1 if n < 2 else n * f(n-1),coding,de,claude
+Erstelle eine HTML-Seite mit einem Formular für Name und E-Mail.,coding,de,claude
+Erkläre mir diesen Code: for (int i = 0; i < 10; i++) { sum += i; },coding,de,claude
+Warum bekomme ich eine NullPointerException in Zeile 12?,coding,de,claude
+Wie mache ich in JavaScript einen fetch-Request mit JSON-Body?,coding,de,claude
+"Schreib eine Funktion in Python, die prüft, ob eine Zahl eine Primzahl ist.",coding,de,claude
+"mein maven build schlägt fehl mit 'cannot find symbol', hilfe",coding,de,claude
+Wie verbinde ich mich in Java mit JDBC zu einer PostgreSQL-Datenbank?,coding,de,claude
+"Refaktoriere diese Methode bitte, sie ist viel zu lang.",coding,de,claude
+"Schreib einen JUnit-Test für eine Methode, die zwei Zahlen addiert.",coding,de,claude
+Wie kann ich in Git den letzten Commit rückgängig machen?,coding,de,claude
+Erstelle ein Dockerfile für eine Spring-Boot-Anwendung.,coding,de,claude
+Wandle diese for-Schleife in einen Java-Stream um: for (String s : list) { if (s.isEmpty()) count++; },coding,de,claude
+Wie schreibe ich einen regulären Ausdruck für österreichische Postleitzahlen?,coding,de,claude
+"Mein Python-Skript ist extrem langsam bei großen CSV-Dateien, wie optimiere ich das?",coding,de,claude
+Programmier mir ein kleines Snake-Spiel in Python.,coding,de,claude
+Was bedeutet der Fehler 'ConcurrentModificationException' und wie behebe ich ihn?,coding,de,claude
+Schreib eine Klasse Konto mit einzahlen und abheben in Java.,coding,de,claude
+Wie lösche ich in SQL doppelte Zeilen aus einer Tabelle?,coding,de,claude
+Gib mir ein Beispiel für ein Singleton-Pattern in Java.,coding,de,claude
+"Kannst du diese Funktion in TypeScript übersetzen? function add(a, b) { return a + b }",coding,de,claude
+wie installiere ich numpy in einer virtuellen umgebung,coding,de,claude
+Implementiere Bubble Sort in C.,coding,de,claude
+"Warum gibt mein Code None zurück? def summe(a, b): print(a + b)",coding,de,claude
+Wie baue ich einen einfachen HTTP-Server in Java ohne Framework?,coding,de,claude
+"Schreib einen Unit-Test mit pytest für eine Funktion, die Strings umdreht.",coding,de,claude
+"Der Merge-Konflikt in meiner pom.xml lässt sich nicht lösen, was tun?",coding,de,claude
+Wie parse ich ein Datum im Format TT.MM.JJJJ in Java?,coding,de,claude
+"Schreib mir eine Python-Funktion, die eine E-Mail-Adresse validiert.",coding,de,claude
+"Mein CSS-Flexbox zentriert das Element nicht, hier der Code: .box { display: flex; }",coding,de,claude
+Wie lese ich in Python eine JSON-Datei ein?,coding,de,claude
+"Füge in diese Methode eine Fehlerbehandlung ein, falls die Datei nicht existiert.",coding,de,claude
+Wie greife ich in React auf den vorherigen State zu?,coding,de,claude
+"Erstelle eine REST-Schnittstelle in Java, die eine Liste von Usern zurückgibt.",coding,de,claude
+Was macht dieser Befehl? git rebase -i HEAD~3,coding,de,claude
+"Schreib ein Programm, das die Fibonacci-Zahlen bis 100 ausgibt.",coding,de,claude
+"Meine Docker-Compose-Datei startet die Datenbank nicht, hier ist sie: services: db: image: postgres",coding,de,claude
+Wie mocke ich ein Repository in Mockito?,coding,de,claude
+konvertier mir diesen python code in java: print([x*2 for x in range(5)]),coding,de,claude
+Schreib eine SQL-Abfrage mit JOIN über die Tabellen orders und customers.,coding,de,claude
+Wie setze ich in Java einen Timeout für einen HttpClient-Request?,coding,de,claude
+"Hilf mir, diesen Stacktrace zu verstehen: at com.app.Main.main(Main.java:14)",coding,de,claude
+"Wie zähle ich in Python, wie oft jedes Wort in einem Text vorkommt?",coding,de,claude
+Write a Python function that checks if a string is a palindrome.,coding,en,claude
+"Why does int x = ""5""; give me a compile error?",coding,en,claude
+Can you refactor this to use streams? list.forEach(x -> { if (x > 3) result.add(x); });,coding,en,claude
+"my react component re-renders infinitely, how do I stop that",coding,en,claude
+Generate a regex that matches Austrian postal codes.,coding,en,claude
+Write JUnit tests for a method that adds two numbers.,coding,en,claude
+How do I convert a String to an int in Java?,coding,en,claude
+Review my Dockerfile: FROM python:3.12 COPY . . RUN pip install -r requirements.txt,coding,en,claude
+"git push says rejected non-fast-forward, how do I fix it?",coding,en,claude
+How do I read a CSV file with pandas and skip the first row?,coding,en,claude
+Write a SQL query that returns the top 5 products by revenue.,coding,en,claude
+fix this bug please: while (i < 10) { System.out.println(i); },coding,en,claude
+Implement binary search in Java.,coding,en,claude
+How can I make an async HTTP call in Python?,coding,en,claude
+Explain what this code does: x = [i for i in range(10) if i % 2 == 0],coding,en,claude
+"I get 'ModuleNotFoundError: No module named pandas', what's wrong?",coding,en,claude
+Write a bash one-liner that counts lines in all .java files.,coding,en,claude
+Create a simple Express.js server with one GET endpoint.,coding,en,claude
+How do I center a div with CSS grid?,coding,en,claude
+Write a Python class for a bank account with deposit and withdraw.,coding,en,claude
+"Convert this JSON to a Java record: {""name"": ""Max"", ""age"": 20}",coding,en,claude
+Why is my SQL query so slow? SELECT * FROM orders WHERE YEAR(date) = 2024,coding,en,claude
+How do I write a unit test for a method that throws an exception?,coding,en,claude
+Give me a Kotlin example of a data class.,coding,en,claude
+What's wrong here? for i in range(len(list)): list.remove(list[i]),coding,en,claude
+Write a function that merges two sorted arrays.,coding,en,claude
+how to undo git add before commit,coding,en,claude
+Help me debug: TypeError: cannot read properties of undefined (reading 'map'),coding,en,claude
+Write a Dockerfile for a Node.js app.,coding,en,claude
+How do I use a HashMap to count word frequencies in Java?,coding,en,claude
+Rewrite this callback code using async/await.,coding,en,claude
+Create a Python script that renames all files in a folder to lowercase.,coding,en,claude
+How do I connect to PostgreSQL from Python?,coding,en,claude
+write a function to reverse a linked list,coding,en,claude
+"My Maven tests are not running, here is my pom.xml snippet: <plugin>surefire</plugin>",coding,en,claude
+How do I handle CORS in a Java HTTP server?,coding,en,claude
+Add input validation to this form handler.,coding,en,claude
+Write a GitLab CI pipeline that runs mvn test.,coding,en,claude
+How do I parse command line arguments in Python?,coding,en,claude
+Show me how to use try-with-resources in Java.,coding,en,claude
+"Optimize this nested loop, it takes forever on large inputs.",coding,en,claude
+How do I generate a UUID in Java?,coding,en,claude
+Write a regular expression to validate an email address.,coding,en,claude
+Why does my Java thread never stop? while(running) { },coding,en,claude
+Write a SQL migration that adds an index on the email column.,coding,en,claude
+Create a React component that shows a list of todos.,coding,en,claude
+How do I mock an HTTP call in pytest?,coding,en,claude
+"Translate this Java code to Python: System.out.println(""Hello"");",coding,en,claude
+"my docker container exits immediately with code 1, logs say 'port already in use'",coding,en,claude
+Implement a simple rate limiter in Java.,coding,en,claude
+Erkläre den Unterschied zwischen TCP und UDP.,explanation,de,claude
+Wie funktioniert ein Hash-Verfahren bei Passwörtern?,explanation,de,claude
+Was ist eine Schleife in der Programmierung?,explanation,de,claude
+Was genau macht ein Load Balancer und wann braucht man einen?,explanation,de,claude
+Warum ist REST zustandslos und was bringt das?,explanation,de,claude
+ich versteh nicht ganz was der unterschied zwischen RAM und festplatte ist,explanation,de,claude
+"Wie funktioniert eigentlich DNS, wenn ich eine Webseite aufrufe?",explanation,de,claude
+Erklär mir bitte das Prinzip der Inflation.,explanation,de,claude
+Was ist der Unterschied zwischen Authentifizierung und Autorisierung?,explanation,de,claude
+Wieso braucht man bei HTTPS ein Zertifikat?,explanation,de,claude
+Wie entsteht ein Regenbogen?,explanation,de,claude
+Was ist der Unterschied zwischen einem Prozess und einem Thread?,explanation,de,claude
+Warum verwendet man in Datenbanken Indizes?,explanation,de,claude
+Was versteht man unter objektorientierter Programmierung?,explanation,de,claude
+Wie funktioniert die Fotosynthese?,explanation,de,claude
+"Erkläre mir, was ein Deadlock ist.",explanation,de,claude
+Was ist Machine Learning und wie unterscheidet es sich von normaler Programmierung?,explanation,de,claude
+Wie funktioniert ein Compiler grob?,explanation,de,claude
+Warum ist der Himmel blau?,explanation,de,claude
+Was sind die Vor- und Nachteile von Microservices?,explanation,de,claude
+Erkläre mir das CAP-Theorem in einfachen Worten.,explanation,de,claude
+Wie funktioniert asymmetrische Verschlüsselung?,explanation,de,claude
+"Warum steigen die Zinsen, wenn die Inflation hoch ist?",explanation,de,claude
+Was ist der Unterschied zwischen Stack und Heap?,explanation,de,claude
+Wie funktioniert Garbage Collection in Java grundsätzlich?,explanation,de,claude
+Was bedeutet Skalierbarkeit bei Software-Systemen?,explanation,de,claude
+Erkläre den Unterschied zwischen Scrum und Kanban.,explanation,de,claude
+Wie funktioniert ein Elektromotor?,explanation,de,claude
+Was ist die Big-O-Notation und wozu braucht man sie?,explanation,de,claude
+Warum gibt es Zeitzonen?,explanation,de,claude
+Was ist der Unterschied zwischen einer Bibliothek und einem Framework?,explanation,de,claude
+Wie entstehen Gezeiten?,explanation,de,claude
+Was macht ein Betriebssystem eigentlich?,explanation,de,claude
+"Erkläre mir, wie ein neuronales Netz lernt.",explanation,de,claude
+Wieso ist Wasser bei 4 Grad am dichtesten?,explanation,de,claude
+Was ist der Unterschied zwischen Virus und Bakterie?,explanation,de,claude
+Wie funktioniert eine Blockchain im Grunde?,explanation,de,claude
+Was versteht man unter Normalisierung in Datenbanken?,explanation,de,claude
+Warum braucht man Caching?,explanation,de,claude
+Was ist der Unterschied zwischen Verschlüsselung und Hashing?,explanation,de,claude
+"Wie funktioniert das Internet, vereinfacht gesagt?",explanation,de,claude
+"Ich hab nicht verstanden, was Rekursion ist. Kannst du es ohne Code erklären?",explanation,de,claude
+Was ist ein Container und wie unterscheidet er sich von einer virtuellen Maschine?,explanation,de,claude
+Warum fliegt ein Flugzeug?,explanation,de,claude
+Was bedeutet Latenz im Netzwerk?,explanation,de,claude
+Erkläre mir die Grundidee von Angebot und Nachfrage.,explanation,de,claude
+Wieso ist Continuous Integration sinnvoll?,explanation,de,claude
+Was ist der Unterschied zwischen SQL- und NoSQL-Datenbanken?,explanation,de,claude
+Wie funktioniert ein Impfstoff?,explanation,de,claude
+Was ist eine API und warum benutzt man sie?,explanation,de,claude
+What is the difference between a process and a thread?,explanation,en,claude
+Explain how public key encryption works in simple terms.,explanation,en,claude
+What are the pros and cons of microservices compared to a monolith?,explanation,en,claude
+Why do we need indexes in a database?,explanation,en,claude
+How does a neural network learn?,explanation,en,claude
+What is the CAP theorem?,explanation,en,claude
+What does garbage collection mean in programming?,explanation,en,claude
+Can you explain what Big O notation is?,explanation,en,claude
+Why is the sky blue?,explanation,en,claude
+How does DNS resolution work?,explanation,en,claude
+What is the difference between authentication and authorization?,explanation,en,claude
+Explain the concept of eventual consistency.,explanation,en,claude
+How does a vaccine train the immune system?,explanation,en,claude
+What is technical debt and why does it matter?,explanation,en,claude
+Why does inflation reduce purchasing power?,explanation,en,claude
+explain recursion to me like I'm five,explanation,en,claude
+What is the difference between TCP and UDP?,explanation,en,claude
+How does HTTPS keep my data safe?,explanation,en,claude
+What's the idea behind dependency injection?,explanation,en,claude
+Why do airplanes fly?,explanation,en,claude
+How do solar panels generate electricity?,explanation,en,claude
+What is the difference between machine learning and deep learning?,explanation,en,claude
+Explain what a race condition is.,explanation,en,claude
+Why are hash tables so fast?,explanation,en,claude
+What does stateless mean in REST APIs?,explanation,en,claude
+How does a load balancer decide where to send traffic?,explanation,en,claude
+What is overfitting in machine learning?,explanation,en,claude
+How do black holes form?,explanation,en,claude
+What is the difference between a compiler and an interpreter?,explanation,en,claude
+Why do we use version control?,explanation,en,claude
+Explain the difference between a virtual machine and a container.,explanation,en,claude
+How does supply and demand set prices?,explanation,en,claude
+What is a deadlock and why does it happen?,explanation,en,claude
+How does the TCP three-way handshake work?,explanation,en,claude
+What is the purpose of a message queue?,explanation,en,claude
+Why do companies use cloud computing?,explanation,en,claude
+What does it mean that Python is dynamically typed?,explanation,en,claude
+How does photosynthesis work?,explanation,en,claude
+What are the SOLID principles?,explanation,en,claude
+Why is it important to normalize a database?,explanation,en,claude
+how does caching improve performance,explanation,en,claude
+What is the difference between precision and recall?,explanation,en,claude
+Why do we sleep?,explanation,en,claude
+What is a CDN and when would I need one?,explanation,en,claude
+Explain how blockchain consensus works.,explanation,en,claude
+What is the role of an operating system kernel?,explanation,en,claude
+Why is encryption at rest important?,explanation,en,claude
+What is latency versus bandwidth?,explanation,en,claude
+How does the immune system recognize viruses?,explanation,en,claude
+What is agile software development?,explanation,en,claude
+"Hallo, wie geht's dir?",other,de,claude
+Hi! Bist du da?,other,de,claude
+"Danke für die Hilfe, schönen Abend noch!",other,de,claude
+Übersetze 'Ich komme morgen später' ins Englische.,other,de,claude
+Übersetz bitte 'Wo ist der Bahnhof?' ins Italienische.,other,de,claude
+Was ist die Hauptstadt von Kanada?,other,de,claude
+Gib mir drei Ideen für ein schnelles Abendessen.,other,de,claude
+"Ich langweile mich, was kann ich am Wochenende machen?",other,de,claude
+Wie schreibt man 'Rhythmus' richtig?,other,de,claude
+Wie spät ist es gerade in Tokio?,other,de,claude
+Übersetze 'Variable' ins Englische.,other,de,claude
+Wofür steht die Abkürzung KB?,other,de,claude
+Fasse diese E-Mail in drei Sätzen zusammen.,other,de,claude
+"Schreib eine kurze E-Mail an meinen Chef, dass ich morgen krank bin.",other,de,claude
+Formuliere diesen Satz höflicher: Schick mir endlich die Unterlagen.,other,de,claude
+Guten Morgen!,other,de,claude
+Erzähl mir einen Witz.,other,de,claude
+Wie viele Einwohner hat Wien?,other,de,claude
+Was bedeutet 'Feierabend' auf Englisch?,other,de,claude
+Gib mir ein Synonym für 'schnell'.,other,de,claude
+Schreib ein kurzes Gedicht über den Herbst.,other,de,claude
+Was soll ich meiner Mutter zum Geburtstag schenken?,other,de,claude
+Wann ist Ostern nächstes Jahr?,other,de,claude
+"Mach aus diesen Stichpunkten einen kurzen Absatz: Meeting verschoben, neuer Termin Freitag, 10 Uhr.",other,de,claude
+Kannst du mir einen Namen für meinen Hund vorschlagen?,other,de,claude
+Wie lange kocht man ein weiches Ei?,other,de,claude
+Korrigiere die Rechtschreibung: Ich hab gestern ein Kuchen gebacken.,other,de,claude
+"Servus, alles klar bei dir?",other,de,claude
+Wer hat die Relativitätstheorie entwickelt?,other,de,claude
+Gib mir eine Packliste für einen Wochenendausflug.,other,de,claude
+Wie heißt der höchste Berg Österreichs?,other,de,claude
+Schreib einen Geburtstagsgruß für meinen besten Freund.,other,de,claude
+Übersetze 'Thank you very much' ins Deutsche.,other,de,claude
+"Danke, das hat geholfen!",other,de,claude
+Welcher Tag ist heute?,other,de,claude
+"Fasse diesen Text kurz zusammen: Die Sitzung wurde auf nächste Woche verschoben, weil zwei Mitglieder krank sind.",other,de,claude
+Was ist ein gutes Rezept für Pfannkuchen?,other,de,claude
+Nenn mir drei bekannte Bücher von Kafka.,other,de,claude
+Schreib einen Tweet über unseren neuen Release.,other,de,claude
+Wie sagt man 'guten Appetit' auf Französisch?,other,de,claude
+Ich bin müde.,other,de,claude
+Wie wird das Wetter morgen in Graz?,other,de,claude
+Mach mir einen Trainingsplan für drei Tage die Woche.,other,de,claude
+Wie alt ist der Eiffelturm?,other,de,claude
+Schreib eine Einladung zu meiner Geburtstagsparty.,other,de,claude
+Kannst du mir einen Film für heute Abend empfehlen?,other,de,claude
+Welche Farbe entsteht aus Blau und Gelb?,other,de,claude
+Bitte formuliere eine Absage für ein Meeting.,other,de,claude
+ok cool,other,de,claude
+Was ist das Plural von 'Kaktus'?,other,de,claude
+Good morning! Hope you're having a nice day.,other,en,claude
+Translate 'Hello World' into German.,other,en,claude
+hey whats up,other,en,claude
+How do you say 'good luck' in Spanish?,other,en,claude
+When was the Eiffel Tower built?,other,en,claude
+Suggest a good name for my new cat.,other,en,claude
+What's a synonym for 'happy'?,other,en,claude
+"Thanks a lot, bye!",other,en,claude
+Summarize this email in two sentences.,other,en,claude
+Write a short birthday message for my sister.,other,en,claude
+Tell me a joke.,other,en,claude
+What is the capital of Australia?,other,en,claude
+Make this sentence sound more professional: we cant do it.,other,en,claude
+Give me three ideas for a weekend trip.,other,en,claude
+What should I cook tonight?,other,en,claude
+Write a haiku about coffee.,other,en,claude
+How many days are in a leap year?,other,en,claude
+Who wrote Romeo and Juliet?,other,en,claude
+Can you recommend a good podcast?,other,en,claude
+Translate 'Wie geht es dir?' into English.,other,en,claude
+Fix the grammar: he don't like apples.,other,en,claude
+hello,other,en,claude
+What time is it in New York right now?,other,en,claude
+Write a polite email declining a meeting invitation.,other,en,claude
+Give me a packing list for a beach holiday.,other,en,claude
+What's the population of Germany?,other,en,claude
+"Turn these notes into a short paragraph: launch delayed, new date Monday.",other,en,claude
+Recommend a movie for a rainy Sunday.,other,en,claude
+What is the plural of 'mouse'?,other,en,claude
+Write a LinkedIn post about finishing my exams.,other,en,claude
+How long should I boil pasta?,other,en,claude
+Who is the current mascot of the Olympics?,other,en,claude
+Can you help me plan a birthday party?,other,en,claude
+What's the tallest building in the world?,other,en,claude
+"nice, thanks!",other,en,claude
+Write a short motivational quote.,other,en,claude
+How do you spell 'necessary'?,other,en,claude
+Give me five fun facts about cats.,other,en,claude
+What does 'Feierabend' mean in English?,other,en,claude
+Draft a thank-you note for my colleague.,other,en,claude
+Which planet is closest to the sun?,other,en,claude
+Write a short story about a lost robot.,other,en,claude
+What's a good gift for a coworker?,other,en,claude
+Shorten this text to one sentence: the meeting is moved to Friday because the room is booked.,other,en,claude
+good night,other,en,claude
+How many ounces are in a pound?,other,en,claude
+Suggest a name for my bakery.,other,en,claude
+Rewrite this sentence in a friendlier tone: send me the report now.,other,en,claude
+What year did the Berlin Wall fall?,other,en,claude
+"i'm bored, any ideas?",other,en,claude

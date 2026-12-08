@@ -1,0 +1,46 @@
+text,category,language,source
+Write a Python function that filters all even numbers from a list.,coding,en,team_uebersetzt
+How can I search an ArrayList in Java for a specific value?,coding,en,team_uebersetzt
+Warum bekomme ich in JavaScript den Fehler 'Unexpected token'?,coding,de,team
+"Erstelle eine SQL-Abfrage, die alle Bestellungen aus dem letzten Monat anzeigt.",coding,de,team
+How can I open multiple files at the same time in Python?,coding,en,team_uebersetzt
+"Schreib ein kleines Programm in Java, das einen Taschenrechner simuliert.",coding,de,team
+"Mein CSS funktioniert nicht richtig, warum wird die Hintergrundfarbe nicht angezeigt?",coding,de,team
+How do I create a new branch in Git and switch to it?,coding,en,team_uebersetzt
+"Erstelle eine Funktion in JavaScript, die überprüft, ob ein Wort einen bestimmten Buchstaben enthält.",coding,de,team
+Wie verbinde ich eine MySQL-Datenbank mit einer PHP-Anwendung?,coding,de,team
+Kannst du diesen Python-Code optimieren? Er läuft bei großen Listen sehr langsam.,coding,de,team
+Wie kann ich in Java eine CSV-Datei einlesen und die Daten speichern?,coding,de,team
+Write a simple REST API endpoint with Flask in Python.,coding,en,team_uebersetzt
+Warum funktioniert mein JavaScript-Event-Listener nicht?,coding,de,team
+Erstelle eine HTML-Tabelle mit fünf Spalten und drei Beispielzeilen.,coding,de,team
+Explain the difference between RAM and ROM.,explanation,en,team_uebersetzt
+Wie funktioniert künstliche Intelligenz eigentlich?,explanation,de,team
+Was ist der Unterschied zwischen WLAN und mobilem Internet?,explanation,de,team
+Why is the moon sometimes visible during the day?,explanation,en,team_uebersetzt
+Wie funktioniert ein GPS-System und wie findet es meinen Standort?,explanation,de,team
+What are quantum computers?,explanation,en,team_uebersetzt
+"Erklär mir bitte, wie eine Suchmaschine Webseiten findet und sortiert.",explanation,de,team
+Why does iron rust and how can it be prevented?,explanation,en,team_uebersetzt
+Was ist der Unterschied zwischen Brutto und Netto?,explanation,de,team
+Wie funktioniert ein Kühlschrank und warum wird es darin kalt?,explanation,de,team
+What does open source mean for software?,explanation,en,team_uebersetzt
+Wie entsteht ein Gewitter und warum gibt es Blitz und Donner?,explanation,de,team
+Was ist der Unterschied zwischen künstlicher Intelligenz und menschlicher Intelligenz?,explanation,de,team
+Warum ist Bewegung wichtig für den menschlichen Körper?,explanation,de,team
+Wie funktioniert eine Wärmepumpe?,explanation,de,claude
+Hi! What are you up to right now?,other,en,team_uebersetzt
+"Kannst du mir eine kurze Nachricht schreiben, um mich für ein Vorstellungsgespräch zu bedanken?",other,de,team
+Übersetze bitte 'Ich freue mich auf unser Wiedersehen' ins Englische.,other,de,team
+What could I give my dad for Christmas?,other,en,team_uebersetzt
+"Schreib eine freundliche WhatsApp-Nachricht, um einen Termin zu verschieben.",other,de,team
+Can you give me five ideas for a cheap lunch?,other,en,team_uebersetzt
+Wie kann ich mich bei einem Freund für meine Verspätung entschuldigen?,other,de,team
+"Erzähl mir eine kurze Geschichte über einen Hund, der ein Abenteuer erlebt.",other,de,team
+Which sights should I see when visiting Salzburg?,other,en,team_uebersetzt
+Formuliere diese Nachricht professioneller: Ich kann heute leider nicht kommen.,other,de,team
+Kannst du mir einen lustigen Namen für eine Gaming-Gruppe vorschlagen?,other,de,team
+Wie schreibt man eine gute Bewerbung für einen Nebenjob?,other,de,team
+Fasse diesen Text in einfachen Worten zusammen: Die Veranstaltung wurde wegen organisatorischer Probleme verschoben.,other,de,team
+"Was kann ich machen, wenn ich am Wochenende nichts vorhabe?",other,de,team
+Write me a short message congratulating someone on passing an exam.,other,en,team_uebersetzt
